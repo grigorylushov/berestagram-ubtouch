@@ -1,1 +1,1 @@
-{"policy_version":20.04,"policy_groups":["networking","webview"]}
+{"policy_version":20.04,"policy_groups":["networking","webview","content_exchange"]}
